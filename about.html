@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>About</title>
+  </head>
+  <body>
+    <nav class="navbar section-center page">
+      <div>
+        <ul class="links">
+          <li>
+            <a href="index.html">Home</a>
+          </li>
+          <li>
+            <a href="./products.html">Products</a>
+          </li>
+          <li>
+            <a href="./about.html">About</a>
+          </li>
+        </ul>
+
+        <button class="menu-btn"><i class="fa-solid fa-bars"></i></button>
+      </div>
+
+      <img src="./images/logo-black.svg" alt="logo" />
+
+      <div class="cart-container">
+        <button class="cart-btn">
+          <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+        <span class="total-items-count">0</span>
+      </div>
+    </nav>
+
+    <section class="navigation-container">
+      <div class="section-center">
+        <div class="navigation-links-container">
+          <a href="./index.html">Home</a>
+          <span>/</span>
+          <a href="#">About</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="our-history">
+      <div class="section-center about-container">
+        <div class="title">
+          <h2><span>/</span>Our History</h2>
+        </div>
+        <p>
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugiat
+          accusantium sapiente tempora sed dolore esse deserunt eaque excepturi,
+          delectus error accusamus vel eligendi, omnis beatae. Quisquam, dicta.
+          Eos quod quisquam esse recusandae vitae neque dolore, obcaecati
+          incidunt sequi blanditiis est exercitationem molestiae delectus saepe
+          odio eligendi modi porro eaque in libero minus unde sapiente
+          consectetur architecto. Ullam rerum, nemo iste ex, eaque perspiciatis
+          nisi, eum totam velit saepe sed quos similique amet. Ex, voluptate
+          accusamus nesciunt totam vitae esse iste.
+        </p>
+      </div>
+    </section>
+
+    <section class="sidebar-overlay">
+      <section class="sidebar-container">
+        <button class="close-menu-btn">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <ul class="sidebar-links">
+          <li>
+            <a href="./index.html"
+              ><span><i class="fa-solid fa-house"></i></span>Home</a
+            >
+          </li>
+          <li>
+            <a href="./products.html"
+              ><span><i class="fa-solid fa-house"></i></span>Products</a
+            >
+          </li>
+          <li>
+            <a href="./about.html"
+              ><span><i class="fa-solid fa-house"></i></span>About</a
+            >
+          </li>
+        </ul>
+      </section>
+    </section>
+
+    <section class="cart-overlay">
+      <div class="cart-section">
+        <header>
+          <h3>Your Bag</h3>
+          <button class="close-cart-btn">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </header>
+        <div class="cart-products-container">
+          <article class="cart-product">
+            <img
+              src="https://www.course-api.com/images/store/product-4.jpeg"
+              alt=""
+            />
+            <div class="cart-product-info">
+              <h4>High-Back Bench</h4>
+              <p>$9.99</p>
+              <button class="cart-remove-item">remove</button>
+            </div>
+            <div class="cart-num-of-items-container">
+              <button><i class="fa-solid fa-angle-up"></i></button>
+              <span class="cart-single-item-count">5</span>
+              <button><i class="fa-solid fa-angle-down"></i></button>
+            </div>
+          </article>
+        </div>
+        <footer>
+          <p class="cart-total-price">Total: $0.00</p>
+          <button>CHECKOUT</button>
+        </footer>
+      </div>
+    </section>
+
+    <div class="page-loading">
+      <h2>Loading...</h2>
+    </div>
+    <script type="module" src="./src/pages/about.js"></script>
+  </body>
+</html>
