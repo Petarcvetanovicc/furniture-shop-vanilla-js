@@ -282,7 +282,7 @@ body {
   margin-top: 5rem;
   margin-bottom: 5rem;
   display: grid;
-  grid-template-columns: auto 1fr;
+  /* grid-template-columns: auto 1fr; */
   gap: 2rem;
 }
 
@@ -720,6 +720,10 @@ body {
   }
   .product-container {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .products-section {
+    grid-template-columns: auto 1fr;
   }
 
   @media screen and (min-width: 992px) {
